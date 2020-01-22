@@ -1,0 +1,17 @@
+文件名：login_msg
+
+* account: 加密后的账户
+
+* password: 加密后的密码
+
+* cookies : 从服务器拿到的Cookies（用于登录）
+
+* aes_key: 加密后的AES密钥
+
+文件名：setting
+
+* crack_engine_type: 破解验证码的pytorch模型编号（目前有两个已训练好的模型）
+
+* schedule_term_name: 用户选择的课程表显示的学期
+
+* \[学期名字\]: 对应的这个学期的开学日（第一周的周一）
