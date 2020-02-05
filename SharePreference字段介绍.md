@@ -15,3 +15,11 @@
 * schedule_term_name: 用户选择的课程表显示的学期
 
 * \[学期名字\]: 对应的这个学期的开学日（第一周的周一）
+
+* score_term_name: 最近有成绩的学期名字
+
+* auto_assess: 是否自动教评
+
+* exam_term_name: 最近有考试安排的学期名字
+
+* class_room_campus_name: 用户选择的校区
