@@ -23,3 +23,5 @@
 * exam_term_name: 最近有考试安排的学期名字
 
 * class_room_campus_name: 用户选择的校区
+
+* get_school_day_every_time: 是否每次刷新课程表都爬取开学日
