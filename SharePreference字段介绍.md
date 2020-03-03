@@ -25,3 +25,13 @@
 * class_room_campus_name: 用户选择的校区
 
 * get_school_day_every_time: 是否每次刷新课程表都爬取开学日
+
+* check_beta: 是否检查最新beta版
+
+* auto_check_update: 是否每次打开app都检查更新
+
+* schedule_remind: 是否打开课程通知
+
+* notice_remind: 是否打开通告通知
+
+* exam_remind: 是否打开考试安排通知
